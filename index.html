@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>East West University</title>
+
+<meta charset="UTF-8">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #263247;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #071d49;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e6bd62;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e6bd62;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+
+    background-image:
+        linear-gradient(
+            rgba(3,18,45,0.65),
+            rgba(3,18,45,0.65)
+        ),
+        url("ewu-campus.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 30px 20px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 35px;
+    color: #f0f0f0;
+}
+
+.button {
+    background: #e6bd62;
+    color: #071d49;
+    padding: 15px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* GENERAL SECTION */
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 33px;
+    color: #071d49;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 780px;
+    margin: auto;
+    color: #687386;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* CAMPUS LIFE */
+
+.campus {
+    background: #f4f7fb;
+}
+
+/* ACADEMIC PROGRAMMES */
+
+.programmes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 320px;
+    padding: 40px 28px;
+    border-radius: 8px;
+    border: 1px solid #e5eaf1;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.card h3 {
+    color: #174b83;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: #687386;
+    line-height: 1.8;
+}
+
+/* WHY CHOOSE US */
+
+.features {
+    background: #f4f7fb;
+}
+
+.feature-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.feature {
+    background: white;
+    width: 220px;
+    padding: 30px 15px;
+    border-radius: 8px;
+    color: #174b83;
+    font-weight: bold;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+/* FOOTER */
+
+footer {
+    background: #071d49;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    color: #e6bd62;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 2;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+
+    <div class="logo">
+        East West <span>University</span>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#campus">Campus Life</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#about">About</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO BANNER -->
+
+<div class="hero">
+
+    <h1>Welcome to East West University</h1>
+
+    <p>Empowering Minds, Shaping Futures.</p>
+
+    <a href="#programmes" class="button">
+        Explore Programmes
+    </a>
+
+</div>
+
+
+<!-- CAMPUS LIFE -->
+
+<section class="campus" id="campus">
+
+    <h2 class="section-title">
+        Campus Life
+    </h2>
+
+    <p class="description">
+        Experience a vibrant university environment where
+        learning goes beyond classrooms. Discover new
+        opportunities, build friendships, participate in
+        activities and create memories that last a lifetime.
+    </p>
+
+</section>
+
+
+<!-- ACADEMIC PROGRAMMES -->
+
+<section id="programmes">
+
+    <h2 class="section-title">
+        Academic Programmes
+    </h2>
+
+    <p class="description">
+        Explore our academic programmes designed to develop
+        knowledge, skills and prepare students for future
+        opportunities.
+    </p>
+
+    <div class="programmes">
+
+        <div class="card">
+
+            <h3>Bachelor's Programmes</h3>
+
+            <p>
+                Begin your academic journey with undergraduate
+                programmes that build strong foundations,
+                practical skills and professional knowledge.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Master's Programmes</h3>
+
+            <p>
+                Advance your knowledge through postgraduate
+                education, specialized learning, research
+                and professional development.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="features" id="about">
+
+    <h2 class="section-title">
+        Why Choose Us?
+    </h2>
+
+    <div class="feature-list">
+
+        <div class="feature">
+            Quality Education
+        </div>
+
+        <div class="feature">
+            Experienced Faculty
+        </div>
+
+        <div class="feature">
+            Research Opportunities
+        </div>
+
+        <div class="feature">
+            Vibrant Student Life
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>East West University</h3>
+
+    <p>
+        Empowering Minds, Shaping Futures.
+    </p>
+
+    <p>
+        © 2026 East West University. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
